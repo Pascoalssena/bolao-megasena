@@ -167,7 +167,7 @@
 
     <!-- Contador de Números -->
     <div class="counter" id="counterText">
-      Marcados: 0 / 6 (Faltam 6)
+      Marcados: 0 / 7 (Faltam 7)
     </div>
 
     <!-- Grade dos Números (01 a 60) -->
@@ -178,7 +178,7 @@
   </div>
 
   <script>
-    const TOTAL_REQUERIDO = 6;
+    const TOTAL_REQUERIDO = 7;
     const selectedNumbers = new Set();
 
     // URL da sua API do Google Apps Script
@@ -226,7 +226,7 @@
 
       // Atualiza o texto do contador
       if (count === TOTAL_REQUERIDO) {
-        counterText.textContent = "✔ 6 números selecionados!";
+        counterText.textContent = "✔ 7 números selecionados!";
         counterText.style.backgroundColor = "#e8f5e9";
         counterText.style.color = "#1b5e20";
       } else {
